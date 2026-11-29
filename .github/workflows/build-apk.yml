@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: '21'
       - name: fetch web app
         run: mkdir -p www && curl -sL https://y21uu2.github.io/zalat-montaj/ -o www/index.html && wc -c www/index.html
       - run: npm install
